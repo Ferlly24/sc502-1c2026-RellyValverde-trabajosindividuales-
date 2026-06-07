@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regístrate</title>
+
+    <link href="./style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="Registrarse-body">
+
+    <div class="Registrarse-container">
+        <h1 id="title">Regístrate</h1>
+        <form>
+            <label>Ingrese su nombre:</label>
+            <input type="text" placeholder="Ingrese su nombre">
+
+            <label>Ingrese sus apellidos:</label>
+            <input type="text" placeholder="Ingrese sus apellidos">
+            
+            <label>Correo Electrónico:</label>
+            <input type="email" placeholder="ejemplo@correo.com">
+            
+            <label>Contraseña:</label>
+            <input type="password" placeholder="Ingrese su contraseña">
+
+            <label>Tipo de cuenta:</label>
+            <div class="radio-group">
+                <label class="radio-option"><input type="radio" name="tipo_cuenta" value="Personal" checked> Personal</label>
+                <label class="radio-option"><input type="radio" name="tipo_cuenta" value="Business"> Business</label>
+            </div>
+
+            <label for="foto_perfil">Suba una foto de perfil:</label>
+            <input type="file" id="foto_perfil" name="foto_perfil" accept="image/*">
+
+            <label>Ingrese su edad:</label>
+            <input type="number" placeholder="Ingrese su edad">
+
+            <label for="como_nos_conociste">¿Cómo escuchaste de nosotros?</label>
+            <select id="como_nos_conociste" name="como_nos_conociste">
+                <option value="" selected disabled>Seleccione una opción</option>
+                <option value="redes_sociales">Redes sociales</option>
+                <option value="amigo_familiar">Amigo o familiar</option>
+                <option value="busqueda_google">Búsqueda en Google</option>
+                <option value="anuncio">Anuncio publicitario</option>
+                <option value="otro">Otro</option>
+            </select>
+
+            <label>Ingrese su descripción:</label>
+            <input type="text" placeholder="Me gusta programar en la playa">
+
+            <div class="terminos">
+                <input type="checkbox" id="terminos">
+                <span>Acepto los términos y condiciones</span>
+            </div>
+
+            <button type="submit">Registrarse</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
